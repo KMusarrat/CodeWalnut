@@ -1,0 +1,22 @@
+.searchhub-shell {
+  max-width: 1080px;
+}
+
+.product-table th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #495057;
+  white-space: nowrap;
+}
+
+.product-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+  color: #495057;
+}
+
+.category-badge {
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+}
